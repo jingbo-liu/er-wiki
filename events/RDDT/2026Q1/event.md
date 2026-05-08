@@ -14,7 +14,7 @@ extract_state: reviewed
 analysis_state: reviewed
 behavior_review_state: pass
 event_state: draft
-thesis_state: evidence_only
+thesis_state: watch_candidate
 column_state: not_started
 validation_state: not_due
 
@@ -59,8 +59,8 @@ RDDT 2026Q1 交出了增速（+69%）与利润率（EBITDA 40%、FCF 47%）并�
 - extract_state: reviewed
 - analysis_state: reviewed
 - behavior_review_state: pass
-- thesis_state: evidence_only
-- validation_state: not_due
+- thesis_state: watch_candidate
+- validation_state: post_5d_confirmed
 - column_state: not_started
 
 ## 财报前状态
@@ -128,13 +128,13 @@ market 数据可以解释预期变化，但不能反向改写公司披露事实�
 | Pre-earnings close | $147.23 | 日内区间 $143.39–$150.20 | pending | 2026-04-30 regular close |
 | After-hours | Low $142 / High $164.64 | pending | pending | WebSearch 综合媒体；5pm ET 报 $161.02 (+9.37%) |
 | Post 1D | $166.48 (+13.82%) | 14.25M（2.7x avg） | pending vs NASDAQ | 2026-05-01 regular close；超越 $160+ 阈值 |
-| Post 5D | pending | pending | pending | 待验证 |
+| Post 5D | $167.64 (+13.86%) | 7.18M（~1.4x avg） | RDDT +13.86% vs NASDAQ +0.05% | 2026-05-07 regular close；守住 $155+ 阈值；升级至 watch_candidate |
 | Post 20D | pending | pending | pending | 待验证 |
 
 ## 判断
 
-- thesis_state: evidence_only
-- 当前策略含义: 财报事件值得记录，但还不能升级为行动候选。
+- thesis_state: watch_candidate
+- 当前策略含义: post_5d 价格确认完成，升级为 watch_candidate；下一步关注 post_20d 价格稳定性与 Q2 财报数据验证。
 - 未来储备价值: 较高——如果 Q2 数据兑现指引并且 U.S. DAU 出现加速迹象，RDDT 的"盈利平台"重估可能刚开始。
 - 不能升级的原因: post_1d/post_5d 价格承认未验证；U.S. DAU 结构性弱点未改善。
 

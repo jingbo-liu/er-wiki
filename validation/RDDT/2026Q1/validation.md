@@ -2,8 +2,8 @@
 event_id: RDDT-2026Q1
 ticker: RDDT
 period: 2026Q1
-validation_state: post_1d_confirmed
-updated_at: 2026-05-02
+validation_state: post_5d_confirmed
+updated_at: 2026-05-07
 ---
 
 # Validation
@@ -24,9 +24,10 @@ validation 不重新写新分析，只更新上一期 thesis 的确认、削弱�
 
 ## post_5d
 
-- follow-through: pending
-- relative strength: pending
-- status: pending
+- market reaction: 2026-05-07 close $167.64，+$20.41 / +13.86%（from pre-earnings close $147.23）
+- volume: 7.18M vs ~5M avg（约 1.4x 均值，小幅放量，成交量支持）
+- relative strength: RDDT +13.86%（post_5d 5日区间）vs NASDAQ +0.05%（2026-05-07 单日）；RDDT 明显强于大盘
+- status: confirmed；收盘 $167.64 明显高于 $155 阈值，成交量支持，相对强弱维持
 
 ## post_20d
 
@@ -41,5 +42,5 @@ validation 不重新写新分析，只更新上一期 thesis 的确认、削弱�
 
 ## State Update
 
-- new_thesis_state: evidence_only → watch_candidate 候选（待 post_5d 确认后升级）
-- reason: post_1d $166.48 +13.82%，明显超过 $160+ 阈值；成交量 2.7x 均值确认放量；升级至 watch_candidate 需等待 post_5d（2026-05-07）进一步确认守住
+- new_thesis_state: watch_candidate（post_5d 确认后正式升级）
+- reason: post_5d 2026-05-07 收盘 $167.64 +13.86%，守住并小幅扩张；成交量 7.18M vs ~5M avg 继续支持；RDDT 明显强于 NASDAQ（+0.05%）；满足 watch_candidate 升级三条件：$155+ 守住、成交量支持、相对强弱 vs NASDAQ

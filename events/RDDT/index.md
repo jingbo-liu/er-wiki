@@ -2,7 +2,7 @@
 ticker: RDDT
 company: Reddit, Inc.
 sector: Communication Services
-updated_at: 2026-05-02
+updated_at: 2026-05-07
 ---
 
 # RDDT 财报事件索引
@@ -13,7 +13,7 @@ updated_at: 2026-05-02
 
 | 季度 | 报告日 | thesis_state | 一句话判断 | post_1d | post_5d | event |
 |---|---|---|---|---|---|---|
-| 2026Q1 | 2026-04-30 | evidence_only | 高增速与高利润率同时兑现（EBITDA 40%、FCF 47%），EPS 大幅超预期；U.S. DAUq +7% 是结构性弱点，价格确认待验证 | $166.48 +13.82%（confirmed） | pending | [event](2026Q1/event.md) |
+| 2026Q1 | 2026-04-30 | watch_candidate | 高增速与高利润率同时兑现（EBITDA 40%、FCF 47%），EPS 大幅超预期；U.S. DAUq +7% 是结构性弱点，post_5d 价格确认完成 | $166.48 +13.82%（confirmed） | $167.64 +13.86%（confirmed） | [event](2026Q1/event.md) |
 
 ## 跨季度关键指标追踪
 
